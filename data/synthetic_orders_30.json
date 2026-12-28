@@ -1,0 +1,718 @@
+{
+  "pilot_a": {
+    "id": "pilot_a",
+    "name": "Pilot A · İstanbul – Kadıköy Mikro Dağıtım Merkezi",
+    "city": "İstanbul",
+    "country": "Türkiye",
+    "hub": {
+      "hub_id": "HUB-IST-01",
+      "name": "Kadıköy Mikro Dağıtım Merkezi",
+      "lat": 40.9905,
+      "lon": 29.0285
+    },
+    "co2_g_per_km": 145,
+    "vehicle_max_kg": 35.0,
+    "couriers": [
+      {
+        "courier_id": "KUR-A1",
+        "name": "Ahmet K. (E-Moped)",
+        "max_kg": 35.0,
+        "g_co2_km": 145
+      },
+      {
+        "courier_id": "KUR-A2",
+        "name": "Elif Y. (E-Kargo)",
+        "max_kg": 35.0,
+        "g_co2_km": 145
+      },
+      {
+        "courier_id": "KUR-A3",
+        "name": "Murat D. (Elektrikli Van)",
+        "max_kg": 35.0,
+        "g_co2_km": 145
+      }
+    ],
+    "sellers": [
+      {
+        "seller_id": "SAT-A1",
+        "name": "Moda Fırın & Kahve"
+      },
+      {
+        "seller_id": "SAT-A2",
+        "name": "Bahariye Organik Pazar"
+      },
+      {
+        "seller_id": "SAT-A3",
+        "name": "Yeldeğirmeni Kitabevi"
+      },
+      {
+        "seller_id": "SAT-A4",
+        "name": "Caferağa Eczane & Bakım"
+      },
+      {
+        "seller_id": "SAT-A5",
+        "name": "Fenerbahçe Yerel Şarküteri"
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "SIP-A01",
+        "seller_id": "SAT-A1",
+        "seller_name": "Moda Fırın & Kahve",
+        "target_zone": "Moda Sahil",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.7,
+        "dest_lat": 40.98006,
+        "dest_lon": 29.02734
+      },
+      {
+        "order_id": "SIP-A02",
+        "seller_id": "SAT-A2",
+        "seller_name": "Bahariye Organik Pazar",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.7,
+        "dest_lat": 40.97233,
+        "dest_lon": 29.04485
+      },
+      {
+        "order_id": "SIP-A03",
+        "seller_id": "SAT-A3",
+        "seller_name": "Yeldeğirmeni Kitabevi",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.8,
+        "dest_lat": 41.00002,
+        "dest_lon": 29.04358
+      },
+      {
+        "order_id": "SIP-A04",
+        "seller_id": "SAT-A4",
+        "seller_name": "Caferağa Eczane & Bakım",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.4,
+        "dest_lat": 40.97852,
+        "dest_lon": 29.05882
+      },
+      {
+        "order_id": "SIP-A05",
+        "seller_id": "SAT-A5",
+        "seller_name": "Fenerbahçe Yerel Şarküteri",
+        "target_zone": "Moda Sahil",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.7,
+        "dest_lat": 40.97815,
+        "dest_lon": 29.02518
+      },
+      {
+        "order_id": "SIP-A06",
+        "seller_id": "SAT-A1",
+        "seller_name": "Moda Fırın & Kahve",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.6,
+        "dest_lat": 40.97459,
+        "dest_lon": 29.04415
+      },
+      {
+        "order_id": "SIP-A07",
+        "seller_id": "SAT-A2",
+        "seller_name": "Bahariye Organik Pazar",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "09:00-11:00",
+        "weight_kg": 3.3,
+        "dest_lat": 41.00597,
+        "dest_lon": 29.03663
+      },
+      {
+        "order_id": "SIP-A08",
+        "seller_id": "SAT-A3",
+        "seller_name": "Yeldeğirmeni Kitabevi",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 6.4,
+        "dest_lat": 40.97977,
+        "dest_lon": 29.05594
+      },
+      {
+        "order_id": "SIP-A09",
+        "seller_id": "SAT-A4",
+        "seller_name": "Caferağa Eczane & Bakım",
+        "target_zone": "Moda Sahil",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.4,
+        "dest_lat": 40.98203,
+        "dest_lon": 29.01988
+      },
+      {
+        "order_id": "SIP-A10",
+        "seller_id": "SAT-A5",
+        "seller_name": "Fenerbahçe Yerel Şarküteri",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.3,
+        "dest_lat": 40.97385,
+        "dest_lon": 29.0387
+      },
+      {
+        "order_id": "SIP-A11",
+        "seller_id": "SAT-A1",
+        "seller_name": "Moda Fırın & Kahve",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.3,
+        "dest_lat": 41.0032,
+        "dest_lon": 29.03563
+      },
+      {
+        "order_id": "SIP-A12",
+        "seller_id": "SAT-A2",
+        "seller_name": "Bahariye Organik Pazar",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.9,
+        "dest_lat": 40.98011,
+        "dest_lon": 29.05614
+      },
+      {
+        "order_id": "SIP-A13",
+        "seller_id": "SAT-A3",
+        "seller_name": "Yeldeğirmeni Kitabevi",
+        "target_zone": "Moda Sahil",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.6,
+        "dest_lat": 40.97751,
+        "dest_lon": 29.02055
+      },
+      {
+        "order_id": "SIP-A14",
+        "seller_id": "SAT-A4",
+        "seller_name": "Caferağa Eczane & Bakım",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.3,
+        "dest_lat": 40.97238,
+        "dest_lon": 29.04082
+      },
+      {
+        "order_id": "SIP-A15",
+        "seller_id": "SAT-A5",
+        "seller_name": "Fenerbahçe Yerel Şarküteri",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.0,
+        "dest_lat": 41.00301,
+        "dest_lon": 29.03945
+      },
+      {
+        "order_id": "SIP-A16",
+        "seller_id": "SAT-A1",
+        "seller_name": "Moda Fırın & Kahve",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.6,
+        "dest_lat": 40.97987,
+        "dest_lon": 29.05552
+      },
+      {
+        "order_id": "SIP-A17",
+        "seller_id": "SAT-A2",
+        "seller_name": "Bahariye Organik Pazar",
+        "target_zone": "Moda Sahil",
+        "time_window": "11:00-13:00",
+        "weight_kg": 3.5,
+        "dest_lat": 40.97935,
+        "dest_lon": 29.01943
+      },
+      {
+        "order_id": "SIP-A18",
+        "seller_id": "SAT-A3",
+        "seller_name": "Yeldeğirmeni Kitabevi",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "11:00-13:00",
+        "weight_kg": 3.8,
+        "dest_lat": 40.97689,
+        "dest_lon": 29.04266
+      },
+      {
+        "order_id": "SIP-A19",
+        "seller_id": "SAT-A4",
+        "seller_name": "Caferağa Eczane & Bakım",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "11:00-13:00",
+        "weight_kg": 4.6,
+        "dest_lat": 41.00333,
+        "dest_lon": 29.03698
+      },
+      {
+        "order_id": "SIP-A20",
+        "seller_id": "SAT-A5",
+        "seller_name": "Fenerbahçe Yerel Şarküteri",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.2,
+        "dest_lat": 40.97886,
+        "dest_lon": 29.05558
+      },
+      {
+        "order_id": "SIP-A21",
+        "seller_id": "SAT-A1",
+        "seller_name": "Moda Fırın & Kahve",
+        "target_zone": "Moda Sahil",
+        "time_window": "11:00-13:00",
+        "weight_kg": 5.9,
+        "dest_lat": 40.9779,
+        "dest_lon": 29.02516
+      },
+      {
+        "order_id": "SIP-A22",
+        "seller_id": "SAT-A2",
+        "seller_name": "Bahariye Organik Pazar",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.2,
+        "dest_lat": 40.97644,
+        "dest_lon": 29.03898
+      },
+      {
+        "order_id": "SIP-A23",
+        "seller_id": "SAT-A3",
+        "seller_name": "Yeldeğirmeni Kitabevi",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.3,
+        "dest_lat": 41.00692,
+        "dest_lon": 29.03837
+      },
+      {
+        "order_id": "SIP-A24",
+        "seller_id": "SAT-A4",
+        "seller_name": "Caferağa Eczane & Bakım",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 4.2,
+        "dest_lat": 40.98054,
+        "dest_lon": 29.06057
+      },
+      {
+        "order_id": "SIP-A25",
+        "seller_id": "SAT-A5",
+        "seller_name": "Fenerbahçe Yerel Şarküteri",
+        "target_zone": "Moda Sahil",
+        "time_window": "11:00-13:00",
+        "weight_kg": 4.0,
+        "dest_lat": 40.98063,
+        "dest_lon": 29.02173
+      },
+      {
+        "order_id": "SIP-A26",
+        "seller_id": "SAT-A1",
+        "seller_name": "Moda Fırın & Kahve",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "11:00-13:00",
+        "weight_kg": 3.7,
+        "dest_lat": 40.97418,
+        "dest_lon": 29.04313
+      },
+      {
+        "order_id": "SIP-A27",
+        "seller_id": "SAT-A2",
+        "seller_name": "Bahariye Organik Pazar",
+        "target_zone": "Acıbadem / Koşuyolu",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.1,
+        "dest_lat": 41.0024,
+        "dest_lon": 29.04388
+      },
+      {
+        "order_id": "SIP-A28",
+        "seller_id": "SAT-A3",
+        "seller_name": "Yeldeğirmeni Kitabevi",
+        "target_zone": "Göztepe Merkez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 5.5,
+        "dest_lat": 40.98194,
+        "dest_lon": 29.05876
+      },
+      {
+        "order_id": "SIP-A29",
+        "seller_id": "SAT-A4",
+        "seller_name": "Caferağa Eczane & Bakım",
+        "target_zone": "Moda Sahil",
+        "time_window": "11:00-13:00",
+        "weight_kg": 4.6,
+        "dest_lat": 40.98258,
+        "dest_lon": 29.0241
+      },
+      {
+        "order_id": "SIP-A30",
+        "seller_id": "SAT-A5",
+        "seller_name": "Fenerbahçe Yerel Şarküteri",
+        "target_zone": "Fenerbahçe / Kalamış",
+        "time_window": "11:00-13:00",
+        "weight_kg": 5.2,
+        "dest_lat": 40.97244,
+        "dest_lon": 29.03714
+      }
+    ]
+  },
+  "pilot_b": {
+    "id": "pilot_b",
+    "name": "Pilot B · Berlin – Kreuzberg EcoHub Ağı",
+    "city": "Berlin",
+    "country": "Almanya",
+    "hub": {
+      "hub_id": "HUB-BER-01",
+      "name": "Kreuzberg EcoHub",
+      "lat": 52.4985,
+      "lon": 13.4185
+    },
+    "co2_g_per_km": 120,
+    "vehicle_max_kg": 30.0,
+    "couriers": [
+      {
+        "courier_id": "KUR-B1",
+        "name": "Lukas M. (E-Cargo Bike)",
+        "max_kg": 30.0,
+        "g_co2_km": 120
+      },
+      {
+        "courier_id": "KUR-B2",
+        "name": "Anna S. (E-Cargo Bike)",
+        "max_kg": 30.0,
+        "g_co2_km": 120
+      },
+      {
+        "courier_id": "KUR-B3",
+        "name": "Tim W. (E-Cargo Van)",
+        "max_kg": 30.0,
+        "g_co2_km": 120
+      }
+    ],
+    "sellers": [
+      {
+        "seller_id": "SAT-B1",
+        "name": "Oranien Bio Markt"
+      },
+      {
+        "seller_id": "SAT-B2",
+        "name": "Kotti Backhaus"
+      },
+      {
+        "seller_id": "SAT-B3",
+        "name": "Bergmann Buchladen"
+      },
+      {
+        "seller_id": "SAT-B4",
+        "name": "Wrangel Apotheke"
+      },
+      {
+        "seller_id": "SAT-B5",
+        "name": "Graefe Feinkost"
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "SIP-B01",
+        "seller_id": "SAT-B1",
+        "seller_name": "Oranien Bio Markt",
+        "target_zone": "Bergmannkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.6,
+        "dest_lat": 52.48717,
+        "dest_lon": 13.392
+      },
+      {
+        "order_id": "SIP-B02",
+        "seller_id": "SAT-B2",
+        "seller_name": "Kotti Backhaus",
+        "target_zone": "Wrangelkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 4.1,
+        "dest_lat": 52.50219,
+        "dest_lon": 13.43929
+      },
+      {
+        "order_id": "SIP-B03",
+        "seller_id": "SAT-B3",
+        "seller_name": "Bergmann Buchladen",
+        "target_zone": "Oranienplatz",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.9,
+        "dest_lat": 52.49944,
+        "dest_lon": 13.41829
+      },
+      {
+        "order_id": "SIP-B04",
+        "seller_id": "SAT-B4",
+        "seller_name": "Wrangel Apotheke",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "09:00-11:00",
+        "weight_kg": 1.9,
+        "dest_lat": 52.49684,
+        "dest_lon": 13.43201
+      },
+      {
+        "order_id": "SIP-B05",
+        "seller_id": "SAT-B5",
+        "seller_name": "Graefe Feinkost",
+        "target_zone": "Bergmannkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.0,
+        "dest_lat": 52.48831,
+        "dest_lon": 13.3997
+      },
+      {
+        "order_id": "SIP-B06",
+        "seller_id": "SAT-B1",
+        "seller_name": "Oranien Bio Markt",
+        "target_zone": "Wrangelkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.9,
+        "dest_lat": 52.49888,
+        "dest_lon": 13.44231
+      },
+      {
+        "order_id": "SIP-B07",
+        "seller_id": "SAT-B2",
+        "seller_name": "Kotti Backhaus",
+        "target_zone": "Oranienplatz",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.0,
+        "dest_lat": 52.49891,
+        "dest_lon": 13.41584
+      },
+      {
+        "order_id": "SIP-B08",
+        "seller_id": "SAT-B3",
+        "seller_name": "Bergmann Buchladen",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.8,
+        "dest_lat": 52.49135,
+        "dest_lon": 13.43147
+      },
+      {
+        "order_id": "SIP-B09",
+        "seller_id": "SAT-B4",
+        "seller_name": "Wrangel Apotheke",
+        "target_zone": "Bergmannkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 1.9,
+        "dest_lat": 52.49198,
+        "dest_lon": 13.39254
+      },
+      {
+        "order_id": "SIP-B10",
+        "seller_id": "SAT-B5",
+        "seller_name": "Graefe Feinkost",
+        "target_zone": "Wrangelkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.3,
+        "dest_lat": 52.50463,
+        "dest_lon": 13.44194
+      },
+      {
+        "order_id": "SIP-B11",
+        "seller_id": "SAT-B1",
+        "seller_name": "Oranien Bio Markt",
+        "target_zone": "Oranienplatz",
+        "time_window": "09:00-11:00",
+        "weight_kg": 5.1,
+        "dest_lat": 52.50427,
+        "dest_lon": 13.41288
+      },
+      {
+        "order_id": "SIP-B12",
+        "seller_id": "SAT-B2",
+        "seller_name": "Kotti Backhaus",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "09:00-11:00",
+        "weight_kg": 3.8,
+        "dest_lat": 52.49495,
+        "dest_lon": 13.42913
+      },
+      {
+        "order_id": "SIP-B13",
+        "seller_id": "SAT-B3",
+        "seller_name": "Bergmann Buchladen",
+        "target_zone": "Bergmannkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.9,
+        "dest_lat": 52.4874,
+        "dest_lon": 13.39826
+      },
+      {
+        "order_id": "SIP-B14",
+        "seller_id": "SAT-B4",
+        "seller_name": "Wrangel Apotheke",
+        "target_zone": "Wrangelkiez",
+        "time_window": "09:00-11:00",
+        "weight_kg": 2.9,
+        "dest_lat": 52.49978,
+        "dest_lon": 13.44672
+      },
+      {
+        "order_id": "SIP-B15",
+        "seller_id": "SAT-B5",
+        "seller_name": "Graefe Feinkost",
+        "target_zone": "Oranienplatz",
+        "time_window": "09:00-11:00",
+        "weight_kg": 1.5,
+        "dest_lat": 52.50152,
+        "dest_lon": 13.41514
+      },
+      {
+        "order_id": "SIP-B16",
+        "seller_id": "SAT-B1",
+        "seller_name": "Oranien Bio Markt",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "09:00-11:00",
+        "weight_kg": 6.4,
+        "dest_lat": 52.49188,
+        "dest_lon": 13.43319
+      },
+      {
+        "order_id": "SIP-B17",
+        "seller_id": "SAT-B2",
+        "seller_name": "Kotti Backhaus",
+        "target_zone": "Bergmannkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 1.8,
+        "dest_lat": 52.4878,
+        "dest_lon": 13.39529
+      },
+      {
+        "order_id": "SIP-B18",
+        "seller_id": "SAT-B3",
+        "seller_name": "Bergmann Buchladen",
+        "target_zone": "Wrangelkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 4.0,
+        "dest_lat": 52.50141,
+        "dest_lon": 13.44224
+      },
+      {
+        "order_id": "SIP-B19",
+        "seller_id": "SAT-B4",
+        "seller_name": "Wrangel Apotheke",
+        "target_zone": "Oranienplatz",
+        "time_window": "11:00-13:00",
+        "weight_kg": 6.1,
+        "dest_lat": 52.50047,
+        "dest_lon": 13.41333
+      },
+      {
+        "order_id": "SIP-B20",
+        "seller_id": "SAT-B5",
+        "seller_name": "Graefe Feinkost",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "11:00-13:00",
+        "weight_kg": 1.9,
+        "dest_lat": 52.49561,
+        "dest_lon": 13.42974
+      },
+      {
+        "order_id": "SIP-B21",
+        "seller_id": "SAT-B1",
+        "seller_name": "Oranien Bio Markt",
+        "target_zone": "Bergmannkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.2,
+        "dest_lat": 52.4856,
+        "dest_lon": 13.39187
+      },
+      {
+        "order_id": "SIP-B22",
+        "seller_id": "SAT-B2",
+        "seller_name": "Kotti Backhaus",
+        "target_zone": "Wrangelkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.1,
+        "dest_lat": 52.50213,
+        "dest_lon": 13.44369
+      },
+      {
+        "order_id": "SIP-B23",
+        "seller_id": "SAT-B3",
+        "seller_name": "Bergmann Buchladen",
+        "target_zone": "Oranienplatz",
+        "time_window": "11:00-13:00",
+        "weight_kg": 5.0,
+        "dest_lat": 52.50487,
+        "dest_lon": 13.41653
+      },
+      {
+        "order_id": "SIP-B24",
+        "seller_id": "SAT-B4",
+        "seller_name": "Wrangel Apotheke",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "11:00-13:00",
+        "weight_kg": 6.0,
+        "dest_lat": 52.49651,
+        "dest_lon": 13.42932
+      },
+      {
+        "order_id": "SIP-B25",
+        "seller_id": "SAT-B5",
+        "seller_name": "Graefe Feinkost",
+        "target_zone": "Bergmannkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 1.7,
+        "dest_lat": 52.49262,
+        "dest_lon": 13.39918
+      },
+      {
+        "order_id": "SIP-B26",
+        "seller_id": "SAT-B1",
+        "seller_name": "Oranien Bio Markt",
+        "target_zone": "Wrangelkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 2.0,
+        "dest_lat": 52.50417,
+        "dest_lon": 13.44786
+      },
+      {
+        "order_id": "SIP-B27",
+        "seller_id": "SAT-B2",
+        "seller_name": "Kotti Backhaus",
+        "target_zone": "Oranienplatz",
+        "time_window": "11:00-13:00",
+        "weight_kg": 1.7,
+        "dest_lat": 52.50478,
+        "dest_lon": 13.41784
+      },
+      {
+        "order_id": "SIP-B28",
+        "seller_id": "SAT-B3",
+        "seller_name": "Bergmann Buchladen",
+        "target_zone": "Paul-Lincke-Ufer",
+        "time_window": "11:00-13:00",
+        "weight_kg": 5.2,
+        "dest_lat": 52.49508,
+        "dest_lon": 13.43333
+      },
+      {
+        "order_id": "SIP-B29",
+        "seller_id": "SAT-B4",
+        "seller_name": "Wrangel Apotheke",
+        "target_zone": "Bergmannkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 1.9,
+        "dest_lat": 52.48564,
+        "dest_lon": 13.39973
+      },
+      {
+        "order_id": "SIP-B30",
+        "seller_id": "SAT-B5",
+        "seller_name": "Graefe Feinkost",
+        "target_zone": "Wrangelkiez",
+        "time_window": "11:00-13:00",
+        "weight_kg": 3.9,
+        "dest_lat": 52.49834,
+        "dest_lon": 13.44752
+      }
+    ]
+  }
+}

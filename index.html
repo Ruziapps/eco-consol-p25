@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECO-CONSOL (P25) · Düşük Emisyonlu Teslimat Konsolidasyonu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>ECO-CONSOL (P25) · Düşük Emisyonlu Teslimat Konsolidasyonu</h1>
+      <p>Ruzi Ahmedov (2303013130) · Sipariş Gruplama, Rota Planı ve Mesafe Karşılaştırma Prototipi</p>
+    </div>
+    <div class="controls">
+      <div class="control-group">
+        <label for="pilotSelect">Pilot Bağlamı</label>
+        <select id="pilotSelect">
+          <option value="pilot_a">Pilot A · İstanbul (Kadıköy)</option>
+          <option value="pilot_b">Pilot B · Berlin (Kreuzberg)</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="roleSelect">Kullanıcı Rolü (KG-02)</label>
+        <select id="roleSelect">
+          <option value="manager">Mikro Merkez Yöneticisi</option>
+          <option value="seller">Yerel Satıcı (Yalnızca Kendi Siparişleri)</option>
+          <option value="courier">Kurye (Yalnızca Atanan Rotalar)</option>
+        </select>
+      </div>
+      <button id="runConsolidateBtn" class="btn btn-success">Konsolidasyonu Çalıştır</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-label">Görüntülenen Sipariş</div>
+        <div class="kpi-value" id="kpiOrders">30</div>
+        <div class="kpi-sub" id="kpiBatches">0 konsolide grup</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Tekli Sefer Toplam KM (Taban)</div>
+        <div class="kpi-value" id="kpiSingleKm">0.0 km</div>
+        <div class="kpi-sub">Konsolidasyonsuz gidiş-dönüş</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Konsolide Rota Toplam KM</div>
+        <div class="kpi-value" id="kpiConsolKm">0.0 km</div>
+        <div class="kpi-sub">Çok duraklı optimize rota</div>
+      </div>
+      <div class="kpi-card highlight">
+        <div class="kpi-label">Toplam Mesafe Tasarrufu (H1)</div>
+        <div class="kpi-value" id="kpiSavedPct">%0.0</div>
+        <div class="kpi-sub" id="kpiSavedKm">0.0 km tasarruf</div>
+      </div>
+      <div class="kpi-card highlight">
+        <div class="kpi-label">Tahmini CO₂ Tasarrufu (FG-03)</div>
+        <div class="kpi-value" id="kpiCo2">0 kg</div>
+        <div class="kpi-sub" id="kpiExecTime">Süre: 0 ms (KG-01 ≤ 3000 ms)</div>
+      </div>
+    </section>
+
+    <section class="main-grid">
+      <div class="card">
+        <div class="card-header">
+          <h2>Bölge ve Rota Görselleştirici (FG-02)</h2>
+          <label style="font-size:0.82rem; cursor:pointer;">
+            <input type="checkbox" id="toggleSingleLines" checked /> Tekli seferleri göster (kırmızı kesik)
+          </label>
+        </div>
+        <div class="map-wrap">
+          <svg id="routeMap" viewBox="0 0 640 360" aria-label="Mikro dağıtım rota haritası"></svg>
+        </div>
+        <div class="legend">
+          <span><i class="dot" style="background:#1f3864;"></i> Mikro Dağıtım Merkezi</span>
+          <span><i class="dot" style="background:#2e75b6;"></i> Konsolide Çok Duraklı Rota</span>
+          <span><i class="dot" style="background:#d9534f;"></i> Tekli Sefer (Konsolidasyonsuz)</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>Bölge Bazlı KM Karşılaştırması & Dışa Aktarım (FG-03)</h2>
+          <div style="display:flex; gap:6px;">
+            <button id="exportCsvBtn" class="btn btn-sm">CSV İndir</button>
+            <button id="exportJsonBtn" class="btn btn-sm btn-primary">JSON İndir</button>
+          </div>
+        </div>
+        <div id="zoneBars"></div>
+        <div id="roleNotice" class="alert"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tabBatches">Konsolide Gruplar & Rotalar (FG-01 / FG-02)</button>
+        <button class="tab-btn" data-tab="tabOrders">Siparişler & Yeni Sipariş Ekle (30 Sentetik)</button>
+        <button class="tab-btn" data-tab="tabTests">Otomatik Kabul Testleri (TV-01..TV-03)</button>
+      </div>
+
+      <div id="tabBatches" class="tab-panel active">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Grup Kodu</th>
+                <th>Bölge & Zaman</th>
+                <th>Kurye</th>
+                <th>Kapasite (kg)</th>
+                <th>Durak Sırası</th>
+                <th>Tekli KM</th>
+                <th>Konsolide KM</th>
+                <th>Tasarruf</th>
+              </tr>
+            </thead>
+            <tbody id="batchesBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tabOrders" class="tab-panel">
+        <div id="orderAlert" class="alert"></div>
+        <form id="addOrderForm" class="form-row">
+          <div>
+            <label for="inZone">Teslimat Bölgesi</label>
+            <select id="inZone"></select>
+          </div>
+          <div>
+            <label for="inTime">Zaman Penceresi</label>
+            <select id="inTime">
+              <option value="09:00-11:00">09:00-11:00</option>
+              <option value="11:00-13:00">11:00-13:00</option>
+            </select>
+          </div>
+          <div>
+            <label for="inWeight">Ağırlık (kg)</label>
+            <input id="inWeight" type="number" step="0.1" min="0.5" max="30" value="3.2" required />
+          </div>
+          <div>
+            <label for="inLat">Enlem (Lat)</label>
+            <input id="inLat" type="number" step="0.0001" value="40.9825" required />
+          </div>
+          <div>
+            <label for="inLon">Boylam (Lon)</label>
+            <input id="inLon" type="number" step="0.0001" value="29.0255" required />
+          </div>
+          <div style="display:flex; align-items:flex-end; gap:6px;">
+            <button type="submit" class="btn btn-primary btn-sm">Sipariş Ekle</button>
+            <button type="button" id="resetOrdersBtn" class="btn btn-sm">30 Siparişi Sıfırla</button>
+          </div>
+        </form>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Sipariş ID</th>
+                <th>Satıcı</th>
+                <th>Bölge</th>
+                <th>Zaman Penceresi</th>
+                <th>Ağırlık</th>
+                <th>Koordinat (Lat, Lon)</th>
+              </tr>
+            </thead>
+            <tbody id="ordersBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div id="tabTests" class="tab-panel">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; flex-wrap:wrap; gap:8px;">
+          <p style="margin:0; font-size:0.86rem; color:var(--muted);">
+            Ek 1 gereksinim izlenebilirlik tablosundaki <strong>TV-01, TV-02 ve TV-03</strong> kabul ölçütlerini canlı veri üzerinde doğrular.
+          </p>
+          <button id="runTestsBtn" class="btn btn-primary btn-sm">Tüm Kabul Testlerini Çalıştır</button>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>Test ID</th>
+              <th>İlgili Gereksinim</th>
+              <th>Test Senaryosu</th>
+              <th>Ölçülen Sonuç</th>
+              <th>Durum</th>
+            </tr>
+          </thead>
+          <tbody id="testsBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
